@@ -1,5 +1,5 @@
 ---
-title: "Hydrogel confinement of the secreted nascent matrix imposes solid stress and mediates pathology of chondrocytes"
+title: "Hydrogel confinement of the secreted nascent matrix imposes solid stress and mediates phenotype of chondrocytes"
 authors: "<b>Song, J.</b>, Loveland, S., Yang, F., Bhutani, N., Levenston, M. E., & Chaudhuri, O."
 journal: "bioRxiv"
 year: "2026"
